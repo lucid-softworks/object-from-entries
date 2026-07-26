@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/object-from-entries",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Create precisely typed objects from property-key entries.",
   "keywords": [
     "entries",
